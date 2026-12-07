@@ -4,8 +4,8 @@ class AMail < Formula
   desc "Local message bus for handing work between AI coding sessions"
   homepage "https://github.com/kelnishi/a-mail"
   # The PyPI package is a-mail-agents. update-a-mail.yml sets url and sha256 from PyPI's JSON.
-  url "https://files.pythonhosted.org/packages/b4/f8/fafc254c7e27323a75f8a624391b755042ef8a504217d03df220ea944b0f/a_mail_agents-0.15.4.tar.gz"
-  sha256 "c5d7ecf97529d92bc6214432e75738094a7340c1d789f9c3cb06c6788aa330e4"
+  url "https://files.pythonhosted.org/packages/1a/5a/88bb19f9f9e461ec931c9c7ffcc7a23f0745fb00921ba8e006ad84ea6882/a_mail_agents-0.16.0.tar.gz"
+  sha256 "66dba79a8ade30dc7828760cc1a9e42a5819713c37774ef582789f451e268326"
   license "MIT"
 
   depends_on "python@3.15"
